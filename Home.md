@@ -48,7 +48,10 @@ da8ea67e10a6c5183d2b973fdf8c1423053e8979 Neues kivitendo Design Aenderungen in t
 3fb30e00e46d4aa61b40ef793d21e75d8ba7df35 Neues kivitendo Design Aenderungen in templates/webpages/do/..
 867b69c47468635e46ed40f34d8907a97258fa7f Neues kivitendo Design Aenderungen in templates/webpages/dbupgrade/..
 5b8ff438672be40b321bbe27e01ae852a3bb9045 Neues kivitendo Design restliche Aenderungen in templates/webpages/c*
-? ** andreas ** 996219548d95794fcbf984085362907aa9e659bf Neues kivitendo Design Aenderungen in templates/webpages/customer_vendor/..
+** andreas ** 996219548d95794fcbf984085362907aa9e659bf Neues kivitendo Design Aenderungen in templates/webpages/customer_vendor/..
+! ** andreas ** -> faee5ebde9c484a80b9df676de9c47b291d55cd0 Design4.0 Aenderungen in templates/webpages/customer_vendor/..
+** andreas** -> 8a9cd96233174dec7c389491036d68e15cb6be2b Design4.0 diverse Kosmetik in templates/webpages/customer_vendor/..
+** andreas ** -> a084a5d05bd97016716107dcbfc56549c2920f58 Design4.0 Kosmetik USE + INCLUDE Anweis. in templates/webpages/customer_vendor/..
 ** andreas ** 1d695e2066b644841d4849569c49999f9f13768c Neues kivitendo Design Aenderungen in templates/webpages/csv_import/..
 ! ** andreas ** -> fded5371e0b5643d023c371ddaaa288946a83f4d Design-4.0: Aenderungen in templates/webpages/csv_import/..
 ** andreas ** -> 52ebf50b62b453b14033047a4ad11322d53b649f Design-4.0: Kosmetik Pfad: templates/webpages/csv_import/..
