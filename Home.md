@@ -55,7 +55,7 @@ da8ea67e10a6c5183d2b973fdf8c1423053e8979 Neues kivitendo Design Aenderungen in t
 ** andreas ** 1d695e2066b644841d4849569c49999f9f13768c Neues kivitendo Design Aenderungen in templates/webpages/csv_import/..
 ! ** andreas ** -> fded5371e0b5643d023c371ddaaa288946a83f4d Design-4.0: Aenderungen in templates/webpages/csv_import/..
 ** andreas ** -> 52ebf50b62b453b14033047a4ad11322d53b649f Design-4.0: Kosmetik Pfad: templates/webpages/csv_import/..
-6a47fed7c867c2fa4a8ced72e2d1dd92bf2471c7 Neues kivitendo Design Aenderungen in templates/webpages/common/..
+? ** andreas ** 6a47fed7c867c2fa4a8ced72e2d1dd92bf2471c7 Neues kivitendo Design Aenderungen in templates/webpages/common/..
 a3bdaf9d43dbce5706babf47f9fd694b2fe5cf72 Neues kivitendo Design Aenderungen in templates/webpages/client_config/..
 2707d93c5a94b2f3f837303f9a210cad92c66689 Neues kivitendo Design restliche Aenderungen in templates/webpages/b*
 9ebc730ebea711874d6f49b2f9ca07e855b72a08 Neues kivitendo Design Aenderungen in templates/webpages/bank_transactions/..
