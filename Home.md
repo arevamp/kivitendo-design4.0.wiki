@@ -13,7 +13,17 @@ b9c13b70ee3a9ba26c7d944407b925ca6c41f9a7 Neues kivitendo Design Aenderungen in t
 444983ea46e884d174b004dc49d00a78d34b8df0 Neues kivitendo Design Aenderungen in templates/webpages/shop*
 ** hpschlaepfer ** 55035612be6831281d6b6928419a7619e5669cee Neues kivitendo Design Aenderungen in templates/webpages/sepa/..
 576f51ce718c190381f2fcfc23e637e17c86ef6c Neues kivitendo Design restliche Aenderungen in templates/webpages/r*
+
 **bernd** 3d66b397b5ff28b1c7557539dcf4faaea36ed4d3 Neues kivitendo Design Aenderungen in templates/webpages/rp/..
+**bernd** -> 3a8b091368a08d0eab67694af9405503f99ce56e Design 4.0: Anpassungen neues kivitendo Design in templates/webpages/rp/..
+**bernd** -> 8c96010cf039076e593dbe08337a6cca94ff24e3 Design 4.0: Kosmetik in templates/webpages/rp/..: TT-Tags geändert
+**bernd** -> cbd8ca4a1a3f5b22d50e137eeabf619e59a43726 Design 4.0: <p>-Tag entfernt in template html_report_susa
+**bernd** -> 17c2617ca896131a3c4df331233e74c29e377edd Design 4.0: Kosmetik: templates/webpages/rp/.. (Umbrüche/Leerzeilen)
+**bernd** -> 4fa2220be11c4fec71bcbb1e0492edeb280d1943 Design 4.0: Kosmetik: templates/webpages/rp/*: USE-Anweisung geändert
+**bernd** -> 03b50512834143abd3835463ec9b8baaabdcb88b Design 4.0: ok? templates ar aging_ar_bottom: hidden rownumber entfernt
+**bernd** -> 67fabdf14336ea0fd02e3897a3c6ec92a5a73b76 Design 4.0: Kosmetik: template ar aging_ar_bottom: USE-Anweisung geändert
+**bernd** -> f4efd66d44a60a590372ff32415bbb2f7eec039b Design 4.0: Kosmetik: template ar aging_ar_bottom: USE in eigenen Zeilen
+
 1467b6f2a7ba23f91a5844fc793133fc4229f3b4 Neues kivitendo Design restliche Aenderungen in templates/webpages/requirement_spec_*
 4da90c254567f13058d9ce87e9abdd611a5f64ab Neues kivitendo Design Aenderungen in templates/webpages/requirement_spec/..
 909bab716b2c75fdb907328ab8db73bad015d1fd Neues kivitendo Design Aenderungen in templates/webpages/reconciliation/..
