@@ -43,7 +43,7 @@ d7639a6c65f6820d41e22d1b684a3bd86591bb5d Neues kivitendo Design Aenderungen in t
 9684230e49fedf374dce6768a87aef4ac0aa75e4 Neues kivitendo Design Aenderungen in templates/webpages/gl/..
 394f67b583057384c8bfd36c148953e49dcd7a4c Neues kivitendo Design Aenderungen in templates/webpages/generic*
 da8ea67e10a6c5183d2b973fdf8c1423053e8979 Neues kivitendo Design Aenderungen in templates/webpages/f*
-1d42407b344f5a7653b753845c4dfd1d481db57a Neues kivitendo Design Aenderungen in templates/webpages/e*
+? ** rebootl ** 1d42407b344f5a7653b753845c4dfd1d481db57a Neues kivitendo Design Aenderungen in templates/webpages/e*
 8f5246ba7cc3b5cb38e5e939ed0642bea64d8367 Neues kivitendo Design restliche Aenderungen in templates/webpages/d*
 3fb30e00e46d4aa61b40ef793d21e75d8ba7df35 Neues kivitendo Design Aenderungen in templates/webpages/do/..
 867b69c47468635e46ed40f34d8907a97258fa7f Neues kivitendo Design Aenderungen in templates/webpages/dbupgrade/..
