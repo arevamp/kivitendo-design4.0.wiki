@@ -31,7 +31,7 @@ b9c13b70ee3a9ba26c7d944407b925ca6c41f9a7 Neues kivitendo Design Aenderungen in t
 444983ea46e884d174b004dc49d00a78d34b8df0 Neues kivitendo Design Aenderungen in templates/webpages/shop*
 55035612be6831281d6b6928419a7619e5669cee Neues kivitendo Design Aenderungen in templates/webpages/sepa/..
 576f51ce718c190381f2fcfc23e637e17c86ef6c Neues kivitendo Design restliche Aenderungen in templates/webpages/r*
-bernd 3d66b397b5ff28b1c7557539dcf4faaea36ed4d3 Neues kivitendo Design Aenderungen in templates/webpages/rp/..
+**bernd** 3d66b397b5ff28b1c7557539dcf4faaea36ed4d3 Neues kivitendo Design Aenderungen in templates/webpages/rp/..
 1467b6f2a7ba23f91a5844fc793133fc4229f3b4 Neues kivitendo Design restliche Aenderungen in templates/webpages/requirement_spec_*
 4da90c254567f13058d9ce87e9abdd611a5f64ab Neues kivitendo Design Aenderungen in templates/webpages/requirement_spec/..
 909bab716b2c75fdb907328ab8db73bad015d1fd Neues kivitendo Design Aenderungen in templates/webpages/reconciliation/..
