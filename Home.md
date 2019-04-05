@@ -41,7 +41,7 @@ d7639a6c65f6820d41e22d1b684a3bd86591bb5d Neues kivitendo Design Aenderungen in t
 da8ea67e10a6c5183d2b973fdf8c1423053e8979 Neues kivitendo Design Aenderungen in templates/webpages/f*
 1d42407b344f5a7653b753845c4dfd1d481db57a Neues kivitendo Design Aenderungen in templates/webpages/e*
 8f5246ba7cc3b5cb38e5e939ed0642bea64d8367 Neues kivitendo Design restliche Aenderungen in templates/webpages/d*
-** sgal ** 3fb30e00e46d4aa61b40ef793d21e75d8ba7df35 Neues kivitendo Design Aenderungen in templates/webpages/do/..
+3fb30e00e46d4aa61b40ef793d21e75d8ba7df35 Neues kivitendo Design Aenderungen in templates/webpages/do/..
 867b69c47468635e46ed40f34d8907a97258fa7f Neues kivitendo Design Aenderungen in templates/webpages/dbupgrade/..
 5b8ff438672be40b321bbe27e01ae852a3bb9045 Neues kivitendo Design restliche Aenderungen in templates/webpages/c*
 996219548d95794fcbf984085362907aa9e659bf Neues kivitendo Design Aenderungen in templates/webpages/customer_vendor/..
@@ -52,7 +52,7 @@ a3bdaf9d43dbce5706babf47f9fd694b2fe5cf72 Neues kivitendo Design Aenderungen in t
 9ebc730ebea711874d6f49b2f9ca07e855b72a08 Neues kivitendo Design Aenderungen in templates/webpages/bank_transactions/..
 f640c02127197884b6ee7244f25b5f10f0b75d66 Neues kivitendo Design Aenderungen in templates/webpages/amcvar/.. ap/.. ar/..
 2a97e655e92b373e1b80526a22686da670777d13 Neues kivitendo Design Aenderungen in templates/webpages/am/..
-58ca9076f0b605e39e5efd30489a4d066ff6c5f7 Neues kivitendo Design Aenderungen in templates/webpages/admin/..
+** sgal ** 58ca9076f0b605e39e5efd30489a4d066ff6c5f7 Neues kivitendo Design Aenderungen in templates/webpages/admin/..
 d80f175e9c1da03decc7ea96408d93b13f18febd Neues kivitendo Design Aenderungen in templates/webpages/acc*
 1d200c9dd5fd40647d3a577e6b3c22127e05563d Design-4.0: Kosmetik: templates/webpages/acc*: USE-Anweisung geändert
 67f005e6e9d2e332ec5094d7b584ef6bbe53cfcf Neues kivitendo Design neues Verzeichnis css/developement
