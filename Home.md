@@ -1,6 +1,6 @@
 Bitte tragt hier die Commits ein, die Ihr bearbeitet:52ebf50b62b453b14033047a4ad11322d53b649f Design-4.0: Kosmetik Pfad: templates/webpages/csv_import/..
 
-? am Anfang bedeutet: ist momentan in Arbeit
+? am Anfang bedeutet: ist momentan in Arbeit<br />
 ! am Anfang bedeutet: ist neu committed, muss aber noch von jemand anderem weiter bearbeitet werden
 
 # originale commits aus design_4.0-sort_commits
