@@ -10,8 +10,9 @@ Bitte tragt hier die Commits ein, die Ihr bearbeitet:52ebf50b62b453b14033047a4ad
 1dc2e239c4180479c55086bc733b3a93e15c6467 Design 4.0: Übersetzungen
 31157ef998ed7bf55d1fca0d0a65d632c8d3c787 Neues kivitendo Design restliche Aenderungen in templates/webpages/*
 ** woernie ** e47b2d7056b7d9a71996398786d0fc562742cc17 Neues kivitendo Design Aenderungen in templates/webpages/wh/..
-00f9fde8066684ed9eb8a23196ad10b470842c06 Neues kivitendo Design Aenderungen in templates/webpages/ustva/..
-    ** rebootl ** beb68b4a39c21 Design-4.0: Kosmetik: templates/webpages/ustva*: USE-Anweisung geändert
+! ** rebootl ** 00f9fde8066684ed9eb8a23196ad10b470842c06 Neues kivitendo Design Aenderungen in templates/webpages/ustva/..
+** rebootl ** -> 97980418675933d8a61d9ff8277d6e7c0442add0 Neues kivitendo Design Aenderungen in templates/webpages/ustva/..
+** rebootl ** -> beb68b4a39c21b29c529e3124a32ff3339a6ab2d Design-4.0: Kosmetik: templates/webpages/ustva*: USE-Anweisung geändert
 b9c13b70ee3a9ba26c7d944407b925ca6c41f9a7 Neues kivitendo Design Aenderungen in templates/webpages/simple_system_settings/..
 444983ea46e884d174b004dc49d00a78d34b8df0 Neues kivitendo Design Aenderungen in templates/webpages/shop*
 ** hpschlaepfer ** 55035612be6831281d6b6928419a7619e5669cee Neues kivitendo Design Aenderungen in templates/webpages/sepa/..
