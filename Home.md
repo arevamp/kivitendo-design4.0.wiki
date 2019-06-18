@@ -47,7 +47,7 @@ da8ea67e10a6c5183d2b973fdf8c1423053e8979 Neues kivitendo Design Aenderungen in t
 ! ** rebootl ** -> 099f45f66e2e0f28be0510b8818adaff5384f1f2 Neues kivitendo Design restliche Aenderungen in templates/webpages/e*
 ** rebootl ** -> 81c20c83718efb0c2ea7b179bd0a334e821bdd50 Design-4.0: Kosmetik: templates/webpages/e*: Einrückung, [%-, etc.
 ** rebootl ** -> 9bc184ab10b4ba6e62be72bbf5671733a447e2d2 Design-4.0: Kosmetik: templates/webpages/e*: USE-Anweisung geändert
-8f5246ba7cc3b5cb38e5e939ed0642bea64d8367 Neues kivitendo Design restliche Aenderungen in templates/webpages/d*
+?** hpschlaepfer ** -> 8f5246ba7cc3b5cb38e5e939ed0642bea64d8367 Neues kivitendo Design restliche Aenderungen in templates/webpages/d*
 3fb30e00e46d4aa61b40ef793d21e75d8ba7df35 Neues kivitendo Design Aenderungen in templates/webpages/do/..
 867b69c47468635e46ed40f34d8907a97258fa7f Neues kivitendo Design Aenderungen in templates/webpages/dbupgrade/..
 5b8ff438672be40b321bbe27e01ae852a3bb9045 Neues kivitendo Design restliche Aenderungen in templates/webpages/c*
