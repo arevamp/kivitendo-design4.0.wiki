@@ -35,7 +35,7 @@ b568872b361ed269bf4a35180d34a81563498e4c Neues kivitendo Design Aenderungen in t
 723e315506945237aa616b1cac79b0943594608a Neues kivitendo Design Aenderungen in templates/webpages/price_rule/..
 da7ea731f52760e822b93ff31a342deaf43b7ffd Neues kivitendo Design Aenderungen in templates/webpages/part/..
 d7639a6c65f6820d41e22d1b684a3bd86591bb5d Neues kivitendo Design Aenderungen in templates/webpages/order/..
-9f3acf0101d006a47da674a472eb3d99e40e1458 Neues kivitendo Design Aenderungen in templates/webpages/oe/..
+? **hpschlaepfer ** -> 9f3acf0101d006a47da674a472eb3d99e40e1458 Neues kivitendo Design Aenderungen in templates/webpages/oe/..
 0931ca330e898b1dd81fc68835f2bf2fa65b57e4 Neues kivitendo Design Aenderungen in templates/webpages/m*
 81d847d9131f2acb8dd2d16a9d4e0a9ae81f44d8 Neues kivitendo Design Aenderungen in templates/webpages/l*
 7b57d90696ed5cbac200ed2ce751e5f40f9bd4cd Neues kivitendo Design restliche Aenderungen in templates/webpages/i*
