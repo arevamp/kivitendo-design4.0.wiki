@@ -15,7 +15,7 @@ Bitte tragt hier die Commits ein, die Ihr bearbeitet:
 ** rebootl ** -> e370a82eae5787f72e3d1ed62102d2271ad15548 Design-4.0: Kosmetik: templates/webpages/ustva*: USE-Anweisung geändert
 b9c13b70ee3a9ba26c7d944407b925ca6c41f9a7 Neues kivitendo Design Aenderungen in templates/webpages/simple_system_settings/..
 444983ea46e884d174b004dc49d00a78d34b8df0 Neues kivitendo Design Aenderungen in templates/webpages/shop*
-? ** hpschlaepfer ** 55035612be6831281d6b6928419a7619e5669cee Neues kivitendo Design Aenderungen in templates/webpages/sepa/..
+55035612be6831281d6b6928419a7619e5669cee Neues kivitendo Design Aenderungen in templates/webpages/sepa/..
 576f51ce718c190381f2fcfc23e637e17c86ef6c Neues kivitendo Design restliche Aenderungen in templates/webpages/r*
 
 **bernd** 3d66b397b5ff28b1c7557539dcf4faaea36ed4d3 Neues kivitendo Design Aenderungen in templates/webpages/rp/..
@@ -35,7 +35,9 @@ b568872b361ed269bf4a35180d34a81563498e4c Neues kivitendo Design Aenderungen in t
 723e315506945237aa616b1cac79b0943594608a Neues kivitendo Design Aenderungen in templates/webpages/price_rule/..
 da7ea731f52760e822b93ff31a342deaf43b7ffd Neues kivitendo Design Aenderungen in templates/webpages/part/..
 d7639a6c65f6820d41e22d1b684a3bd86591bb5d Neues kivitendo Design Aenderungen in templates/webpages/order/..
-? **hpschlaepfer ** -> 9f3acf0101d006a47da674a472eb3d99e40e1458 Neues kivitendo Design Aenderungen in templates/webpages/oe/..
+** hpschlaepfer ** 9f3acf0101d006a47da674a472eb3d99e40e1458 Neues kivitendo Design Aenderungen in templates/webpages/oe/..
+** hpschlaepfer ** -> b5bd33e19897988da7b0f3320e9da4f0831ea9d0 Einleitende USE-Anweisungen formatiert (in templates/webpages/oe/..)
+** hpschlaepfer ** -> 8dfb438bd1b217ebdb2afd4d8462f5d380d1b8e3 Neues Design 2019 Standard-Code (in templates/webpages/oe/..)
 0931ca330e898b1dd81fc68835f2bf2fa65b57e4 Neues kivitendo Design Aenderungen in templates/webpages/m*
 81d847d9131f2acb8dd2d16a9d4e0a9ae81f44d8 Neues kivitendo Design Aenderungen in templates/webpages/l*
 7b57d90696ed5cbac200ed2ce751e5f40f9bd4cd Neues kivitendo Design restliche Aenderungen in templates/webpages/i*
@@ -47,8 +49,8 @@ da8ea67e10a6c5183d2b973fdf8c1423053e8979 Neues kivitendo Design Aenderungen in t
 ! ** rebootl ** -> 099f45f66e2e0f28be0510b8818adaff5384f1f2 Neues kivitendo Design restliche Aenderungen in templates/webpages/e*
 ** rebootl ** -> 81c20c83718efb0c2ea7b179bd0a334e821bdd50 Design-4.0: Kosmetik: templates/webpages/e*: Einrückung, [%-, etc.
 ** rebootl ** -> 9bc184ab10b4ba6e62be72bbf5671733a447e2d2 Design-4.0: Kosmetik: templates/webpages/e*: USE-Anweisung geändert
-????? Was n da los ?** hpschlaepfer ** -> 8f5246ba7cc3b5cb38e5e939ed0642bea64d8367 Neues kivitendo Design restliche Aenderungen in templates/webpages/d*
-? ** hpschlaepfer ** -> 3fb30e00e46d4aa61b40ef793d21e75d8ba7df35 Neues kivitendo Design Aenderungen in templates/webpages/do/..
+8f5246ba7cc3b5cb38e5e939ed0642bea64d8367 Neues kivitendo Design restliche Aenderungen in templates/webpages/d*
+3fb30e00e46d4aa61b40ef793d21e75d8ba7df35 Neues kivitendo Design Aenderungen in templates/webpages/do/..
 867b69c47468635e46ed40f34d8907a97258fa7f Neues kivitendo Design Aenderungen in templates/webpages/dbupgrade/..
 5b8ff438672be40b321bbe27e01ae852a3bb9045 Neues kivitendo Design restliche Aenderungen in templates/webpages/c*
 ** andreas ** 996219548d95794fcbf984085362907aa9e659bf Neues kivitendo Design Aenderungen in templates/webpages/customer_vendor/..
@@ -64,7 +66,7 @@ a3bdaf9d43dbce5706babf47f9fd694b2fe5cf72 Neues kivitendo Design Aenderungen in t
 9ebc730ebea711874d6f49b2f9ca07e855b72a08 Neues kivitendo Design Aenderungen in templates/webpages/bank_transactions/..
 f640c02127197884b6ee7244f25b5f10f0b75d66 Neues kivitendo Design Aenderungen in templates/webpages/amcvar/.. ap/.. ar/..
 2a97e655e92b373e1b80526a22686da670777d13 Neues kivitendo Design Aenderungen in templates/webpages/am/..
-? ** sgal ** 58ca9076f0b605e39e5efd30489a4d066ff6c5f7 Neues kivitendo Design Aenderungen in templates/webpages/admin/..
+58ca9076f0b605e39e5efd30489a4d066ff6c5f7 Neues kivitendo Design Aenderungen in templates/webpages/admin/..
 d80f175e9c1da03decc7ea96408d93b13f18febd Neues kivitendo Design Aenderungen in templates/webpages/acc*
 1d200c9dd5fd40647d3a577e6b3c22127e05563d Design-4.0: Kosmetik: templates/webpages/acc*: USE-Anweisung geändert
 67f005e6e9d2e332ec5094d7b584ef6bbe53cfcf Neues kivitendo Design neues Verzeichnis css/developement
