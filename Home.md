@@ -8,7 +8,7 @@ Bitte tragt hier die Commits ein, die Ihr bearbeitet:
 871e8753c8e79fe5cf474d0ad49d53f0267c7da7 Andres Farbschema
 24e6cb85a3e01156460e49291d06bfc62569baae Syntaxfehler in html-Templates behoben
 1dc2e239c4180479c55086bc733b3a93e15c6467 Design 4.0: Übersetzungen
-31157ef998ed7bf55d1fca0d0a65d632c8d3c787 Neues kivitendo Design restliche Aenderungen in templates/webpages/*
+** hpschlaepfer ** -> 31157ef998ed7bf55d1fca0d0a65d632c8d3c787 Neues kivitendo Design restliche Aenderungen in templates/webpages/*
 ? ** woernie ** e47b2d7056b7d9a71996398786d0fc562742cc17 Neues kivitendo Design Aenderungen in templates/webpages/wh/..
 ** rebootl ** 00f9fde8066684ed9eb8a23196ad10b470842c06 Neues kivitendo Design Aenderungen in templates/webpages/ustva/..
 ! ** rebootl ** -> 97980418675933d8a61d9ff8277d6e7c0442add0 Neues kivitendo Design Aenderungen in templates/webpages/ustva/..
