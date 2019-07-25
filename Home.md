@@ -43,14 +43,14 @@ d7639a6c65f6820d41e22d1b684a3bd86591bb5d Neues kivitendo Design Aenderungen in t
 ** hpschlaepfer ** -> 7b57d90696ed5cbac200ed2ce751e5f40f9bd4cd Neues kivitendo Design restliche Aenderungen in templates/webpages/i*
 ** hpschlaepfer ** -> 0d009fe6ef760bc4c2b54005663536e65b70088e Neues kivitendo Design Aenderungen in templates/webpages/inventory/..
 ** hpschlaepfer ** -> 9684230e49fedf374dce6768a87aef4ac0aa75e4 Neues kivitendo Design Aenderungen in templates/webpages/gl/..
-394f67b583057384c8bfd36c148953e49dcd7a4c Neues kivitendo Design Aenderungen in templates/webpages/generic*
+** hpschlaepfer ** -> 394f67b583057384c8bfd36c148953e49dcd7a4c Neues kivitendo Design Aenderungen in templates/webpages/generic*
 ** hpschlaepfer ** -> da8ea67e10a6c5183d2b973fdf8c1423053e8979 Neues kivitendo Design Aenderungen in templates/webpages/f*
 ** rebootl ** 1d42407b344f5a7653b753845c4dfd1d481db57a Neues kivitendo Design Aenderungen in templates/webpages/e*
 ! ** rebootl ** -> 099f45f66e2e0f28be0510b8818adaff5384f1f2 Neues kivitendo Design restliche Aenderungen in templates/webpages/e*
 ** rebootl ** -> 81c20c83718efb0c2ea7b179bd0a334e821bdd50 Design-4.0: Kosmetik: templates/webpages/e*: Einrückung, [%-, etc.
 ** rebootl ** -> 9bc184ab10b4ba6e62be72bbf5671733a447e2d2 Design-4.0: Kosmetik: templates/webpages/e*: USE-Anweisung geändert
 8f5246ba7cc3b5cb38e5e939ed0642bea64d8367 Neues kivitendo Design restliche Aenderungen in templates/webpages/d*
-3fb30e00e46d4aa61b40ef793d21e75d8ba7df35 Neues kivitendo Design Aenderungen in templates/webpages/do/..
+? ** hpschlaepfer ** -> 3fb30e00e46d4aa61b40ef793d21e75d8ba7df35 Neues kivitendo Design Aenderungen in templates/webpages/do/..
 867b69c47468635e46ed40f34d8907a97258fa7f Neues kivitendo Design Aenderungen in templates/webpages/dbupgrade/..
 5b8ff438672be40b321bbe27e01ae852a3bb9045 Neues kivitendo Design restliche Aenderungen in templates/webpages/c*
 ** andreas ** 996219548d95794fcbf984085362907aa9e659bf Neues kivitendo Design Aenderungen in templates/webpages/customer_vendor/..
