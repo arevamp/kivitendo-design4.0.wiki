@@ -52,7 +52,7 @@ d7639a6c65f6820d41e22d1b684a3bd86591bb5d Neues kivitendo Design Aenderungen in t
 MERGECONFLICT hpschlaepfer ** -> 8f5246ba7cc3b5cb38e5e939ed0642bea64d8367 Neues kivitendo Design restliche Aenderungen in templates/webpages/d*
 ** hpschlaepfer ** -> 3fb30e00e46d4aa61b40ef793d21e75d8ba7df35 Neues kivitendo Design Aenderungen in templates/webpages/do/..
 ** hpschlaepfer ** -> 867b69c47468635e46ed40f34d8907a97258fa7f Neues kivitendo Design Aenderungen in templates/webpages/dbupgrade/..
-? ** hpschlaepfer ** -> 5b8ff438672be40b321bbe27e01ae852a3bb9045 Neues kivitendo Design restliche Aenderungen in templates/webpages/c*
+** hpschlaepfer ** -> 5b8ff438672be40b321bbe27e01ae852a3bb9045 Neues kivitendo Design restliche Aenderungen in templates/webpages/c*
 ** andreas ** 996219548d95794fcbf984085362907aa9e659bf Neues kivitendo Design Aenderungen in templates/webpages/customer_vendor/..
 ! ** andreas ** -> faee5ebde9c484a80b9df676de9c47b291d55cd0 Design4.0 Aenderungen in templates/webpages/customer_vendor/..
 ** andreas** -> 8a9cd96233174dec7c389491036d68e15cb6be2b Design4.0 diverse Kosmetik in templates/webpages/customer_vendor/..
@@ -61,7 +61,7 @@ MERGECONFLICT hpschlaepfer ** -> 8f5246ba7cc3b5cb38e5e939ed0642bea64d8367 Neues 
 ! ** andreas ** -> fded5371e0b5643d023c371ddaaa288946a83f4d Design-4.0: Aenderungen in templates/webpages/csv_import/..
 ** andreas ** -> 52ebf50b62b453b14033047a4ad11322d53b649f Design-4.0: Kosmetik Pfad: templates/webpages/csv_import/..
 ? ** andreas ** 6a47fed7c867c2fa4a8ced72e2d1dd92bf2471c7 Neues kivitendo Design Aenderungen in templates/webpages/common/..
-a3bdaf9d43dbce5706babf47f9fd694b2fe5cf72 Neues kivitendo Design Aenderungen in templates/webpages/client_config/..
+! ** hpschlaepfer ** -> a3bdaf9d43dbce5706babf47f9fd694b2fe5cf72 Neues kivitendo Design Aenderungen in templates/webpages/client_config/..
 2707d93c5a94b2f3f837303f9a210cad92c66689 Neues kivitendo Design restliche Aenderungen in templates/webpages/b*
 9ebc730ebea711874d6f49b2f9ca07e855b72a08 Neues kivitendo Design Aenderungen in templates/webpages/bank_transactions/..
 f640c02127197884b6ee7244f25b5f10f0b75d66 Neues kivitendo Design Aenderungen in templates/webpages/amcvar/.. ap/.. ar/..
