@@ -36,23 +36,23 @@ b568872b361ed269bf4a35180d34a81563498e4c Neues kivitendo Design Aenderungen in t
 da7ea731f52760e822b93ff31a342deaf43b7ffd Neues kivitendo Design Aenderungen in templates/webpages/part/..
 d7639a6c65f6820d41e22d1b684a3bd86591bb5d Neues kivitendo Design Aenderungen in templates/webpages/order/..
 ** hpschlaepfer ** 9f3acf0101d006a47da674a472eb3d99e40e1458 Neues kivitendo Design Aenderungen in templates/webpages/oe/..
-** hpschlaepfer ** -> b5bd33e19897988da7b0f3320e9da4f0831ea9d0 Einleitende USE-Anweisungen formatiert (in templates/webpages/oe/..)
-** hpschlaepfer ** -> 8dfb438bd1b217ebdb2afd4d8462f5d380d1b8e3 Neues Design 2019 Standard-Code (in templates/webpages/oe/..)
-** hpschlaepfer ** -> 0931ca330e898b1dd81fc68835f2bf2fa65b57e4 Neues kivitendo Design Aenderungen in templates/webpages/m*
-** hpschlaepfer ** -> 81d847d9131f2acb8dd2d16a9d4e0a9ae81f44d8 Neues kivitendo Design Aenderungen in templates/webpages/l*
-** hpschlaepfer ** -> 7b57d90696ed5cbac200ed2ce751e5f40f9bd4cd Neues kivitendo Design restliche Aenderungen in templates/webpages/i*
-** hpschlaepfer ** -> 0d009fe6ef760bc4c2b54005663536e65b70088e Neues kivitendo Design Aenderungen in templates/webpages/inventory/..
+** hpschlaepfer ** b5bd33e19897988da7b0f3320e9da4f0831ea9d0 Einleitende USE-Anweisungen formatiert (in templates/webpages/oe/..)
+** hpschlaepfer ** 8dfb438bd1b217ebdb2afd4d8462f5d380d1b8e3 Neues Design 2019 Standard-Code (in templates/webpages/oe/..)
+** hpschlaepfer ** 0931ca330e898b1dd81fc68835f2bf2fa65b57e4 Neues kivitendo Design Aenderungen in templates/webpages/m*
+** hpschlaepfer ** 81d847d9131f2acb8dd2d16a9d4e0a9ae81f44d8 Neues kivitendo Design Aenderungen in templates/webpages/l*
+** hpschlaepfer **  7b57d90696ed5cbac200ed2ce751e5f40f9bd4cd Neues kivitendo Design restliche Aenderungen in templates/webpages/i*
+** hpschlaepfer ** 0d009fe6ef760bc4c2b54005663536e65b70088e Neues kivitendo Design Aenderungen in templates/webpages/inventory/..
 ** hpschlaepfer ** -> 9684230e49fedf374dce6768a87aef4ac0aa75e4 Neues kivitendo Design Aenderungen in templates/webpages/gl/..
-** hpschlaepfer ** -> 394f67b583057384c8bfd36c148953e49dcd7a4c Neues kivitendo Design Aenderungen in templates/webpages/generic*
-** hpschlaepfer ** -> da8ea67e10a6c5183d2b973fdf8c1423053e8979 Neues kivitendo Design Aenderungen in templates/webpages/f*
+** hpschlaepfer ** 394f67b583057384c8bfd36c148953e49dcd7a4c Neues kivitendo Design Aenderungen in templates/webpages/generic*
+** hpschlaepfer ** da8ea67e10a6c5183d2b973fdf8c1423053e8979 Neues kivitendo Design Aenderungen in templates/webpages/f*
 ** rebootl ** 1d42407b344f5a7653b753845c4dfd1d481db57a Neues kivitendo Design Aenderungen in templates/webpages/e*
 ! ** rebootl ** -> 099f45f66e2e0f28be0510b8818adaff5384f1f2 Neues kivitendo Design restliche Aenderungen in templates/webpages/e*
 ** rebootl ** -> 81c20c83718efb0c2ea7b179bd0a334e821bdd50 Design-4.0: Kosmetik: templates/webpages/e*: Einrückung, [%-, etc.
 ** rebootl ** -> 9bc184ab10b4ba6e62be72bbf5671733a447e2d2 Design-4.0: Kosmetik: templates/webpages/e*: USE-Anweisung geändert
 MERGECONFLICT hpschlaepfer ** -> 8f5246ba7cc3b5cb38e5e939ed0642bea64d8367 Neues kivitendo Design restliche Aenderungen in templates/webpages/d*
-** hpschlaepfer ** -> 3fb30e00e46d4aa61b40ef793d21e75d8ba7df35 Neues kivitendo Design Aenderungen in templates/webpages/do/..
-** hpschlaepfer ** -> 867b69c47468635e46ed40f34d8907a97258fa7f Neues kivitendo Design Aenderungen in templates/webpages/dbupgrade/..
-** hpschlaepfer ** -> 5b8ff438672be40b321bbe27e01ae852a3bb9045 Neues kivitendo Design restliche Aenderungen in templates/webpages/c*
+** hpschlaepfer ** 3fb30e00e46d4aa61b40ef793d21e75d8ba7df35 Neues kivitendo Design Aenderungen in templates/webpages/do/..
+** hpschlaepfer ** 867b69c47468635e46ed40f34d8907a97258fa7f Neues kivitendo Design Aenderungen in templates/webpages/dbupgrade/..
+** hpschlaepfer ** 5b8ff438672be40b321bbe27e01ae852a3bb9045 Neues kivitendo Design restliche Aenderungen in templates/webpages/c*
 ** andreas ** 996219548d95794fcbf984085362907aa9e659bf Neues kivitendo Design Aenderungen in templates/webpages/customer_vendor/..
 ! ** andreas ** -> faee5ebde9c484a80b9df676de9c47b291d55cd0 Design4.0 Aenderungen in templates/webpages/customer_vendor/..
 ** andreas** -> 8a9cd96233174dec7c389491036d68e15cb6be2b Design4.0 diverse Kosmetik in templates/webpages/customer_vendor/..
