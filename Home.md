@@ -61,13 +61,13 @@ MERGECONFLICT hpschlaepfer ** -> 8f5246ba7cc3b5cb38e5e939ed0642bea64d8367 Neues 
 ! ** andreas ** -> fded5371e0b5643d023c371ddaaa288946a83f4d Design-4.0: Aenderungen in templates/webpages/csv_import/..
 ** andreas ** -> 52ebf50b62b453b14033047a4ad11322d53b649f Design-4.0: Kosmetik Pfad: templates/webpages/csv_import/..
 ? ** andreas ** 6a47fed7c867c2fa4a8ced72e2d1dd92bf2471c7 Neues kivitendo Design Aenderungen in templates/webpages/common/..
-** hpschlaepfer ** -> a3bdaf9d43dbce5706babf47f9fd694b2fe5cf72 Neues kivitendo Design Aenderungen in templates/webpages/client_config/..
-** hpschlaepfer ** -> 2707d93c5a94b2f3f837303f9a210cad92c66689 Neues kivitendo Design restliche Aenderungen in templates/webpages/b*
-** hpschlaepfer ** -> 9ebc730ebea711874d6f49b2f9ca07e855b72a08 Neues kivitendo Design Aenderungen in templates/webpages/bank_transactions/..
-! ** hpschlaepfer ** -> f640c02127197884b6ee7244f25b5f10f0b75d66 Neues kivitendo Design Aenderungen in templates/webpages/amcvar/.. ap/.. ar/..
-2a97e655e92b373e1b80526a22686da670777d13 Neues kivitendo Design Aenderungen in templates/webpages/am/..
-58ca9076f0b605e39e5efd30489a4d066ff6c5f7 Neues kivitendo Design Aenderungen in templates/webpages/admin/..
-d80f175e9c1da03decc7ea96408d93b13f18febd Neues kivitendo Design Aenderungen in templates/webpages/acc*
+** hpschlaepfer ** a3bdaf9d43dbce5706babf47f9fd694b2fe5cf72 Neues kivitendo Design Aenderungen in templates/webpages/client_config/..
+** hpschlaepfer ** 2707d93c5a94b2f3f837303f9a210cad92c66689 Neues kivitendo Design restliche Aenderungen in templates/webpages/b*
+** hpschlaepfer ** 9ebc730ebea711874d6f49b2f9ca07e855b72a08 Neues kivitendo Design Aenderungen in templates/webpages/bank_transactions/..
+** hpschlaepfer ** f640c02127197884b6ee7244f25b5f10f0b75d66 Neues kivitendo Design Aenderungen in templates/webpages/amcvar/.. ap/.. ar/..
+** hpschlaepfer ** 2a97e655e92b373e1b80526a22686da670777d13 Neues kivitendo Design Aenderungen in templates/webpages/am/..
+** hpschlaepfer ** 58ca9076f0b605e39e5efd30489a4d066ff6c5f7 Neues kivitendo Design Aenderungen in templates/webpages/admin/..
+** hpschlaepfer ** d80f175e9c1da03decc7ea96408d93b13f18febd Neues kivitendo Design Aenderungen in templates/webpages/acc*
 1d200c9dd5fd40647d3a577e6b3c22127e05563d Design-4.0: Kosmetik: templates/webpages/acc*: USE-Anweisung geändert
 67f005e6e9d2e332ec5094d7b584ef6bbe53cfcf Neues kivitendo Design neues Verzeichnis css/developement
 dc828656fe5d7896228ba14c226d8bcd6aa70272 Neues kivitendo Design neues Verzeichnis css/less
