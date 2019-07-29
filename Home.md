@@ -30,8 +30,8 @@ Bitte tragt hier die Commits ein, die Ihr bearbeitet:
 
 ** hpschlaepfer ** 1467b6f2a7ba23f91a5844fc793133fc4229f3b4 Neues kivitendo Design restliche Aenderungen in templates/webpages/requirement_spec_*
 ** hpschlaepfer ** 4da90c254567f13058d9ce87e9abdd611a5f64ab Neues kivitendo Design Aenderungen in templates/webpages/requirement_spec/..
-! ** hpschlaepfer ** 909bab716b2c75fdb907328ab8db73bad015d1fd Neues kivitendo Design Aenderungen in templates/webpages/reconciliation/..
-b568872b361ed269bf4a35180d34a81563498e4c Neues kivitendo Design Aenderungen in templates/webpages/project/..
+** hpschlaepfer ** 909bab716b2c75fdb907328ab8db73bad015d1fd Neues kivitendo Design Aenderungen in templates/webpages/reconciliation/..
+! ** hpschlaepfer ** b568872b361ed269bf4a35180d34a81563498e4c Neues kivitendo Design Aenderungen in templates/webpages/project/..
 723e315506945237aa616b1cac79b0943594608a Neues kivitendo Design Aenderungen in templates/webpages/price_rule/..
 da7ea731f52760e822b93ff31a342deaf43b7ffd Neues kivitendo Design Aenderungen in templates/webpages/part/..
 d7639a6c65f6820d41e22d1b684a3bd86591bb5d Neues kivitendo Design Aenderungen in templates/webpages/order/..
