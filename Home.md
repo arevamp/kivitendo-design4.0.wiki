@@ -33,8 +33,8 @@ Bitte tragt hier die Commits ein, die Ihr bearbeitet:
 ** hpschlaepfer ** 909bab716b2c75fdb907328ab8db73bad015d1fd Neues kivitendo Design Aenderungen in templates/webpages/reconciliation/..
 ** hpschlaepfer ** b568872b361ed269bf4a35180d34a81563498e4c Neues kivitendo Design Aenderungen in templates/webpages/project/..
 ** hpschlaepfer ** 723e315506945237aa616b1cac79b0943594608a Neues kivitendo Design Aenderungen in templates/webpages/price_rule/..
-! ** hpschlaepfer ** da7ea731f52760e822b93ff31a342deaf43b7ffd Neues kivitendo Design Aenderungen in templates/webpages/part/..
-d7639a6c65f6820d41e22d1b684a3bd86591bb5d Neues kivitendo Design Aenderungen in templates/webpages/order/..
+** hpschlaepfer ** da7ea731f52760e822b93ff31a342deaf43b7ffd Neues kivitendo Design Aenderungen in templates/webpages/part/..
+! ** hpschlaepfer ** d7639a6c65f6820d41e22d1b684a3bd86591bb5d Neues kivitendo Design Aenderungen in templates/webpages/order/..
 ** hpschlaepfer ** 9f3acf0101d006a47da674a472eb3d99e40e1458 Neues kivitendo Design Aenderungen in templates/webpages/oe/..
 ** hpschlaepfer ** b5bd33e19897988da7b0f3320e9da4f0831ea9d0 Einleitende USE-Anweisungen formatiert (in templates/webpages/oe/..)
 ** hpschlaepfer ** 8dfb438bd1b217ebdb2afd4d8462f5d380d1b8e3 Neues Design 2019 Standard-Code (in templates/webpages/oe/..)
