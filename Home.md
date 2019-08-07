@@ -15,8 +15,8 @@ Bitte tragt hier die Commits ein, die Ihr bearbeitet:
 ** rebootl ** -> e370a82eae5787f72e3d1ed62102d2271ad15548 Design-4.0: Kosmetik: templates/webpages/ustva*: USE-Anweisung geändert
 ** hpschlaepfer ** b9c13b70ee3a9ba26c7d944407b925ca6c41f9a7 Neues kivitendo Design Aenderungen in templates/webpages/simple_system_settings/..
 ** hpschlaepfer ** 444983ea46e884d174b004dc49d00a78d34b8df0 Neues kivitendo Design Aenderungen in templates/webpages/shop*
-! ** hpschlaepfer ** 55035612be6831281d6b6928419a7619e5669cee Neues kivitendo Design Aenderungen in templates/webpages/sepa/..
-576f51ce718c190381f2fcfc23e637e17c86ef6c Neues kivitendo Design restliche Aenderungen in templates/webpages/r*
+** hpschlaepfer ** 55035612be6831281d6b6928419a7619e5669cee Neues kivitendo Design Aenderungen in templates/webpages/sepa/..
+? ** hpschlaepfer ** 576f51ce718c190381f2fcfc23e637e17c86ef6c Neues kivitendo Design restliche Aenderungen in templates/webpages/r*
 
 **bernd** 3d66b397b5ff28b1c7557539dcf4faaea36ed4d3 Neues kivitendo Design Aenderungen in templates/webpages/rp/..
 **bernd** -> 3a8b091368a08d0eab67694af9405503f99ce56e Design 4.0: Anpassungen neues kivitendo Design in templates/webpages/rp/..
