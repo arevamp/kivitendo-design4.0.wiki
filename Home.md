@@ -68,7 +68,7 @@ MERGECONFLICT hpschlaepfer ** -> 8f5246ba7cc3b5cb38e5e939ed0642bea64d8367 Neues 
 ** hpschlaepfer ** 2a97e655e92b373e1b80526a22686da670777d13 Neues kivitendo Design Aenderungen in templates/webpages/am/..
 ** hpschlaepfer ** 58ca9076f0b605e39e5efd30489a4d066ff6c5f7 Neues kivitendo Design Aenderungen in templates/webpages/admin/..
 ** hpschlaepfer ** d80f175e9c1da03decc7ea96408d93b13f18febd Neues kivitendo Design Aenderungen in templates/webpages/acc*
-? ** hpschlaepfer ** (USE-Aend.schon durchgeführt?) 1d200c9dd5fd40647d3a577e6b3c22127e05563d Design-4.0: Kosmetik: templates/webpages/acc*: USE-Anweisung geändert
+** hpschlaepfer ** 1d200c9dd5fd40647d3a577e6b3c22127e05563d Design-4.0: Kosmetik: templates/webpages/acc*: USE-Anweisung geändert
 67f005e6e9d2e332ec5094d7b584ef6bbe53cfcf Neues kivitendo Design neues Verzeichnis css/developement
 dc828656fe5d7896228ba14c226d8bcd6aa70272 Neues kivitendo Design neues Verzeichnis css/less
 9d6c8f70f19ab0abc5fc58fd38733a5fa338be3a Neues kivitendo Design div. Aenderungen in css/..
