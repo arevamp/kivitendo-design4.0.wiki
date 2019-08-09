@@ -42,7 +42,7 @@ todo   e47b2d7056b7d9a71996398786d0fc562742cc17 Neues kivitendo Design Aenderung
 ** hpschlaepfer ** 81d847d9131f2acb8dd2d16a9d4e0a9ae81f44d8 Neues kivitendo Design Aenderungen in templates/webpages/l*
 ** hpschlaepfer **  7b57d90696ed5cbac200ed2ce751e5f40f9bd4cd Neues kivitendo Design restliche Aenderungen in templates/webpages/i*
 ** hpschlaepfer ** 0d009fe6ef760bc4c2b54005663536e65b70088e Neues kivitendo Design Aenderungen in templates/webpages/inventory/..
-** hpschlaepfer ** -> 9684230e49fedf374dce6768a87aef4ac0aa75e4 Neues kivitendo Design Aenderungen in templates/webpages/gl/..
+** hpschlaepfer ** 9684230e49fedf374dce6768a87aef4ac0aa75e4 Neues kivitendo Design Aenderungen in templates/webpages/gl/..
 ** hpschlaepfer ** 394f67b583057384c8bfd36c148953e49dcd7a4c Neues kivitendo Design Aenderungen in templates/webpages/generic*
 ** hpschlaepfer ** da8ea67e10a6c5183d2b973fdf8c1423053e8979 Neues kivitendo Design Aenderungen in templates/webpages/f*
 ** rebootl ** 1d42407b344f5a7653b753845c4dfd1d481db57a Neues kivitendo Design Aenderungen in templates/webpages/e*
