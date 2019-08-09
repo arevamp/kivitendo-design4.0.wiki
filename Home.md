@@ -36,8 +36,8 @@ todo   e47b2d7056b7d9a71996398786d0fc562742cc17 Neues kivitendo Design Aenderung
 ** hpschlaepfer ** da7ea731f52760e822b93ff31a342deaf43b7ffd Neues kivitendo Design Aenderungen in templates/webpages/part/..
 ** hpschlaepfer ** d7639a6c65f6820d41e22d1b684a3bd86591bb5d Neues kivitendo Design Aenderungen in templates/webpages/order/..
 ** hpschlaepfer ** 9f3acf0101d006a47da674a472eb3d99e40e1458 Neues kivitendo Design Aenderungen in templates/webpages/oe/..
-** hpschlaepfer ** b5bd33e19897988da7b0f3320e9da4f0831ea9d0 Einleitende USE-Anweisungen formatiert (in templates/webpages/oe/..)
-** hpschlaepfer ** 8dfb438bd1b217ebdb2afd4d8462f5d380d1b8e3 Neues Design 2019 Standard-Code (in templates/webpages/oe/..)
+** hpschlaepfer ** --> 23276e3db1cdcb414e96afdec9e4e50736173c4b Einleitende USE-Anweisungen formatiert (in templates/webpages/oe/..)
+** hpschlaepfer ** --> 3e4ce3e52c65ec57a18f35bd8508fba76ed1290c Neues Design 2019 Standard-Code (in templates/webpages/oe/..)
 ** hpschlaepfer ** 0931ca330e898b1dd81fc68835f2bf2fa65b57e4 Neues kivitendo Design Aenderungen in templates/webpages/m*
 ** hpschlaepfer ** 81d847d9131f2acb8dd2d16a9d4e0a9ae81f44d8 Neues kivitendo Design Aenderungen in templates/webpages/l*
 ** hpschlaepfer **  7b57d90696ed5cbac200ed2ce751e5f40f9bd4cd Neues kivitendo Design restliche Aenderungen in templates/webpages/i*
